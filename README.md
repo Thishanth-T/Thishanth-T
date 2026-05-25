@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi there 👋 I'm Thishanth
 
-<!--
-**Thishanth-T/Thishanth-T** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Future CSE Engineer passionate about programming, AI, and software development.
 
-Here are some ideas to get you started:
+💻 Currently learning and exploring:
+- Programming Fundamentals
+- Problem Solving
+- Git & GitHub
+- Software Development
+- Different Programming Languages
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Goals:
+- Build real-world projects
+- Strengthen coding and logical thinking skills
+- Explore AI and modern technologies
+- Grow into a strong developer before college
+
+🛠️ Tools & Technologies:
+- Python
+- VS Code
+- GitHub
+- Git
+
+📚 Currently building projects, learning new technologies, and improving step by step.
